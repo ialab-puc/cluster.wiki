@@ -12,7 +12,7 @@ Este código de conducta tiene como finalidad dar algunas guías y buenas práct
 * Todos los proceso que quedarán corriendo de manera offline en el cluster deben ser ejecutados a través de SLURM.
 * Todo código que esté en modo en modo de desarrollo o prueba, debe ser ejecutado sin utilizar las GPUs del cluster, es decir en modo CPU o en [Google Colab](https://colab.research.google.com/).
 
-## Discos compartidos
+### Discos compartidos
 * Debes poner especial atención y nunca llenar los discos o rutas críticas para el funcionamiento del cluster, por ejemplo `/`.
 * Cuando utilices discos compartidos, debes hacerlo con cuidado y preocupar de que estos no se llenen, utilizando el comando `df -h`. 
 * Si notas que a un disco le queda poco espacio, debes avisar inmediatamente.

@@ -1,6 +1,6 @@
 **Este documento está en modo de draft**
 
-Este código de conducta tiene como finalidad dar algunas guías y buenas prácticas para un uso del cluster, con la finalidad de que la convivencia en torno a esta recurso sea lo más fluida posible. 
+Este código de conducta tiene como finalidad dar algunas guías y buenas prácticas para un uso del cluster, con la finalidad de que la convivencia en torno a este recurso sea lo más fluida posible. 
 
 ## Principios
 * Respeto por los demás al interactuar tanto con los recursos compartidos y otros integrantes del grupo.

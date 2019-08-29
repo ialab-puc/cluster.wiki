@@ -20,7 +20,7 @@ Este código de conducta tiene como finalidad dar algunas guías y buenas práct
 * Los `workspace` son discos de trabajo y deben ser solamente utilizados con este fin. Si dejas de utilizar los datos en este debes borrarlos inmediatamente.
 
 ### GPUs
-* No utilizar más de 2 GPUs en un momento dado. En casos excepcionales en que se necesite un número mayor, avisar al resto de los integrantes del laboratorio y ser consciente del resto elegir para el número de GPUs a utilizar.
+* No utilizar más de 2 GPUs en un momento dado. En casos excepcionales en que se necesite un número mayor, avisar al resto de los integrantes del laboratorio y ser consciente del resto para el número de GPUs a utilizar.
 * Si tu experimento no llena la memoria de una GPU y vas a correr más de uno en paralelo, córrelos en la misma GPU utilizando `&`.
 * Para no interferir con la asignación de GPUs de SLURM, no sobrescribir el índice de la GPU en tu script y solamente utilizar la asignación de SLURM para esto.
 * Priorizar el uso de GPUs con menos memoria, dejando las de más memoria para casos que sean necesarias.

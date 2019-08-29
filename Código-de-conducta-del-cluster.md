@@ -32,8 +32,8 @@ Este código de conducta tiene como finalidad dar algunas guías y buenas práct
 * Cuando utilices notebooks utilizando GPUs, debes hacerlo a través de SLURM, asignando un límite de tiempo para que la GPU no quede tomada indefinidamente.
 
 ### Datasets
-* Previamente a a agregar un dataset debes asegurarte de que este no exista previamente en el cluster.
-* Cuando agregues al cluster un dataset que puede ser utilizado por otros integrantes del laboratorio, debes guardarlo en el lugar especificado para esto y dejarlo accesible al resto al agregarlo al [documento de datasets](https://github.com/ialab-puc/cluster/blob/master/datasets.MD).
+* Previamente a agregar un dataset debes asegurarte de que no exista previamente en el cluster.
+* Cuando agregues al cluster un dataset que puede ser utilizado por otros integrantes del laboratorio, debes guardarlo en el lugar especificado para esto. Esto se hace agregándolo al [documento de datasets](https://github.com/ialab-puc/cluster/blob/master/datasets.MD).
 
 ### Home
 * A modo de evitar problemas con tu home, debes revisar periódicamente el espacio libre que tienes.

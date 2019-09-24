@@ -1,4 +1,3 @@
-# Recursos Útiles
 Lista de recursos útiles para un mejor uso del cluster
 
 ### TMUX

@@ -9,6 +9,7 @@ Este código de conducta tiene como finalidad dar algunas guías y buenas práct
 
 ## Buenas Conductas
 ### Uso del cluster
+* No ocupar el servidor kraken para correr trabajos. Este es el servidor de acceso para todos los miembros de IALAB. Cualquier problema efectuado en este servidor puede generar problemas de acceso para todos los miembros del laboratorio.
 * Todos los procesos que quedarán corriendo de manera offline en el cluster deben ser ejecutados a través de SLURM.
 * Todo código que esté en modo en modo de desarrollo o prueba, debe ser ejecutado sin utilizar las GPUs del cluster, es decir en modo CPU o en [Google Colab](https://colab.research.google.com/).
 

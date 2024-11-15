@@ -10,7 +10,7 @@ Este código de conducta tiene como finalidad dar algunas guías y buenas práct
 ## Buenas Conductas
 ### Uso del cluster
 * No ocupar el servidor kraken para correr trabajos. Este es el servidor de acceso para todos los miembros de IALAB. Cualquier problema efectuado en este servidor puede generar problemas de acceso para todos los miembros del laboratorio.
-* Todos los procesos que quedarán corriendo de manera offline en el cluster deben ser ejecutados a través de SLURM.
+* Todos los procesos y/o códigos deberán ser ejecutados exclusivamente a través de SLURM. Cualquier proceso que se encuentra corriendo en forma directa en un nodo, fuera de SLURM, será eliminado.
 * Todo código que esté en modo en modo de desarrollo o prueba, debe ser ejecutado sin utilizar las GPUs del cluster, es decir en modo CPU o en [Google Colab](https://colab.research.google.com/).
 
 ### Discos compartidos
@@ -19,6 +19,7 @@ Este código de conducta tiene como finalidad dar algunas guías y buenas práct
 * Si notas que a un disco le queda poco espacio, debes avisar inmediatamente.
 * En caso de que termines de utilizar los discos compartidos (ya sea por que se terminó un experimento, magister o doctorado), es tu responsabilidad liberar ese espacio.
 * Los `workspace` son discos de trabajo y deben ser solamente utilizados con este fin. Si dejas de utilizar los datos en este debes borrarlos inmediatamente.
+* **Importante:** Los discos compartidos son accedidos através de la red, es por eso que no se debe usar en procesos en donde se va a leer/escribir reiteradamente, por ejemplo lectura durante un entrenamiento, pues se colapsará la red, afectando a todos. Se deben usar los discos locales, o workspace, con este fin.
 
 ### GPUs
 * No utilizar más de 2 GPUs en un momento dado. En casos excepcionales en que se necesite un número mayor, avisar al resto de los integrantes del laboratorio y ser consciente del resto para el número de GPUs a utilizar.
@@ -29,7 +30,7 @@ Este código de conducta tiene como finalidad dar algunas guías y buenas práct
 
 ## Buenas Prácticas
 ### SLURM
-* **Todos los trabajos que se corren en el cluster deben correrse usando slurm.**
+* EL uso de slurm es escencial para la sana coexistencia de personas trabajando en el cluster. Permite transparenta recursos y una asignación equitativa de los recursos del cluster.
 * Para evitar que un proceso interfiera con el del resto de las personas, debes asignar límites de memoria, tiempo, CPUs, etc. a todos tus trabajos.
 * Cuando utilices notebooks utilizando GPUs, debes hacerlo a través de SLURM, asignando un límite de tiempo para que la GPU no quede tomada indefinidamente.
 

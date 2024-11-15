@@ -29,6 +29,7 @@ Este código de conducta tiene como finalidad dar algunas guías y buenas práct
 
 ## Buenas Prácticas
 ### SLURM
+* **Todos los trabajos que se corren en el cluster deben correrse usando slurm.**
 * Para evitar que un proceso interfiera con el del resto de las personas, debes asignar límites de memoria, tiempo, CPUs, etc. a todos tus trabajos.
 * Cuando utilices notebooks utilizando GPUs, debes hacerlo a través de SLURM, asignando un límite de tiempo para que la GPU no quede tomada indefinidamente.
 
